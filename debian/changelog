@@ -41,6 +41,10 @@ ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
     palette index of Kempf tile pixels   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/edad2d0dafcf44fa315eab716fd0
     183ce808053b
+  * fix(cve): CVE-2026-135726 (medium) - avformat/rdt: Check that the
+    stream has an RMStream   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/bc6140f3972b740c6304addaefe5
+    bbbb6046b856
 
  -- majiuping <majiuping@uniontech.com>  Thu, 26 Nov 2026 21:10:00 +0800
 
