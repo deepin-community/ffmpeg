@@ -17,6 +17,10 @@ ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
     scanline the input ends in   Upstream:
     https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/ecd5dfc308a164757e7f25b
     1afefd8db21b43cf9
+  * fix(cve): CVE-2026-120247 (medium) - avcodec/huffyuvdec: zero the
+    rest of a row the input ends in   Upstream:
+    https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/7c73707355708c846f718cc
+    a90096bc1a33c8989
 
  -- majiuping <majiuping@uniontech.com>  Thu, 26 Nov 2026 21:10:00 +0800
 
