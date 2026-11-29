@@ -25,6 +25,10 @@ ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
     index of HAM pixels   Upstream:
     https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/47313ad3f9f33b892384b97
     6fb7c09b3c85fd74e
+  * fix(cve): CVE-2026-135713 (medium) - avformat/mmst: Fail when the
+    ASF header has no packet size or no streams   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/94c3187ef7384735b2902abb34a9
+    5cbe2400a159
 
  -- majiuping <majiuping@uniontech.com>  Thu, 26 Nov 2026 21:10:00 +0800
 
