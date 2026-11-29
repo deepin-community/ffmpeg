@@ -13,6 +13,10 @@ ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
     marker segments   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/e0941f6abba868eff5cdad37eef4
     22342c520e63
+  * fix(cve): CVE-2026-120244 (medium) - avcodec/pcx: zero the rest of a
+    scanline the input ends in   Upstream:
+    https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/ecd5dfc308a164757e7f25b
+    1afefd8db21b43cf9
 
  -- majiuping <majiuping@uniontech.com>  Thu, 26 Nov 2026 21:10:00 +0800
 
