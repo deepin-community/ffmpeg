@@ -37,6 +37,10 @@ ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
     data units shorter than their header   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/7a4da23a852b88f2b29187a0c908
     dc0b911612f9
+  * fix(cve): CVE-2026-135715 (unknown) - avformat/movenc: Check the
+    pixel format for AVIF output   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/6fdfafa31a535c5a6b50712ee85f
+    59c0a7a02bd4
 
  -- majiuping <majiuping@uniontech.com>  Thu, 26 Nov 2026 21:10:00 +0800
 
