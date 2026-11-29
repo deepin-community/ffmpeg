@@ -33,6 +33,10 @@ ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
     framesize attributes without a height   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/e5fe2cbebcb666bb132ab26d8dac
     bace383936c7
+  * fix(cve): CVE-2026-135721 (unknown) - avformat/rtpenc_vc2hq: Stop on
+    data units shorter than their header   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/7a4da23a852b88f2b29187a0c908
+    dc0b911612f9
 
  -- majiuping <majiuping@uniontech.com>  Thu, 26 Nov 2026 21:10:00 +0800
 
