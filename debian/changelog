@@ -1,3 +1,12 @@
+ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-135710 (unknown) - avformat/sierravmd: Do not
+    return the unwritten record space of Indeo3 frames   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/819378bdda9a5d57c6fefa783654
+    2f1e9ec8f55b
+
+ -- deepin-ci-robot <packages@deepin.org>  Mon, 30 Nov 2026 16:25:00 +0800
+
 ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135736 (high) - avfilter/vf_deband: reject the
