@@ -49,6 +49,10 @@ ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
     truncated AMF strings at the bytes read   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/09282853e82a1a881e7e5b061030
     063f48df2b95
+  * fix(cve): CVE-2026-135709 (unknown) - avformat/oggenc: Reset the
+    current page when it cannot be buffered   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/6d40aa17395aaba80922441bcfb5
+    8399a88475e3
 
  -- majiuping <majiuping@uniontech.com>  Thu, 26 Nov 2026 21:10:00 +0800
 
