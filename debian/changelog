@@ -16,6 +16,10 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     the check of ff_alloc_extradata()   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/8e5dd5c728e4f49aad2dfb3852e0
     5375d4a0fa12
+  * fix(cve): CVE-2026-135703 (unknown) - avformat/rtpdec_asf: Reject
+    ASF packet lengths beyond the RTP payload   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/b65f572aebeac1e722590ab54512
+    85403c297839
 
  -- deepin-ci-robot <packages@deepin.org>  Mon, 30 Nov 2026 16:25:00 +0800
 
