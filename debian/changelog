@@ -8,6 +8,10 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     language in the xml:lang attribute   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/bcb5d56b752cba0117eee5d6509d
     fc081de4c326
+  * fix(cve): CVE-2026-135725 (unknown) - avformat/rtmppkt: Make the
+    packet header buffer large enough   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/041098a1a3bee481a1c8e905257b
+    a04dad0c60a1
 
  -- deepin-ci-robot <packages@deepin.org>  Mon, 30 Nov 2026 16:25:00 +0800
 
