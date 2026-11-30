@@ -4,6 +4,10 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     return the unwritten record space of Indeo3 frames   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/819378bdda9a5d57c6fefa783654
     2f1e9ec8f55b
+  * fix(cve): CVE-2026-135711 (unknown) - avformat/ttmlenc: Escape the
+    language in the xml:lang attribute   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/bcb5d56b752cba0117eee5d6509d
+    fc081de4c326
 
  -- deepin-ci-robot <packages@deepin.org>  Mon, 30 Nov 2026 16:25:00 +0800
 
