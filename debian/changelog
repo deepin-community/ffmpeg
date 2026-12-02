@@ -32,6 +32,47 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     formats deeper than 16 bits   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/4fd35f8cd2ee197f12c01ace4649
     b2210556eec1
+  * fix(cve): CVE-2026-137906 (medium) - avformat/imfdec: reject virtual
+    tracks with no resources   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/9473f54c3673b175e2273b07d614
+    49c1ee019eb4
+  * fix(cve): CVE-2026-137905 (medium) - avformat/imfdec: check for a
+    missing or empty Path in the asset map   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/0fe4bd4b435b1de950890d37b1e4
+    df7bae3655b1
+  * fix(cve): CVE-2026-137911 (medium) - avcodec/xwdenc: do not read the
+    scanline padding from the frame   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/f26d201dd87f36e89ab77b5f6897
+    65604c9b06bc
+  * fix(cve): CVE-2026-137909 (medium) - avcodec/xsubenc: reject
+    subtitles without rectangles   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/c4a4d5f72a7d89de23043415a0a4
+    5090c51c502a
+  * fix(cve): CVE-2026-137908 (medium) - avcodec/libsvtav1: unreference
+    the input frame when eb_send_frame() fails   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/c67ac1bc34440829de4ef3b9d152
+    06bb095eed11
+  * fix(cve): CVE-2026-137910 (medium) - avcodec/pcxenc: do not read the
+    scanline padding from the frame   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/b47e96b4eb50fef52cf1a9c7b010
+    0a34cc05cce0
+  * fix(cve): CVE-2026-135722 (high) - avformat/wavenc: Reject peak
+    envelope writing without channels   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/0b1c279b62af82e422e3fc21ba6c
+    c2fc3154dc76
+  * fix(cve): CVE-2026-120243 (medium) - avcodec/g2meet: check the
+    palette index of Kempf tile pixels   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/edad2d0dafcf44fa315eab716fd0
+    183ce808053b
+  * fix(cve): CVE-2026-135726 (medium) - avformat/rdt: Check that the
+    stream has an RMStream   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/bc6140f3972b740c6304addaefe5
+    bbbb6046b856
+  * fix(cve): CVE-2026-120245 (medium) - avcodec/sunrast: zero the rest
+    of the raster the input ends in   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/356a391bf57df2fb80fd61f2821c
+    8c83d15ce180,https://github.com/FFmpeg/FFmpeg/commit/66b6ca270b33fd7
+    4367d7d371f6de16ec664446e
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 09:47:11 +0800
 
