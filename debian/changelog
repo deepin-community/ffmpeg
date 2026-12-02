@@ -73,6 +73,58 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     https://github.com/FFmpeg/FFmpeg/commit/356a391bf57df2fb80fd61f2821c
     8c83d15ce180,https://github.com/FFmpeg/FFmpeg/commit/66b6ca270b33fd7
     4367d7d371f6de16ec664446e
+  * fix(cve): CVE-2026-135704 (medium) - avformat/mxg: Fail on truncated
+    marker segments   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/e0941f6abba868eff5cdad37eef4
+    22342c520e63
+  * fix(cve): CVE-2026-120244 (medium) - avcodec/pcx: zero the rest of a
+    scanline the input ends in   Upstream:
+    https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/ecd5dfc308a164757e7f25b
+    1afefd8db21b43cf9
+  * fix(cve): CVE-2026-120247 (medium) - avcodec/huffyuvdec: zero the
+    rest of a row the input ends in   Upstream:
+    https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/7c73707355708c846f718cc
+    a90096bc1a33c8989
+  * fix(cve): CVE-2026-120246 (medium) - avcodec/cdxl: check the palette
+    index of HAM pixels   Upstream:
+    https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/47313ad3f9f33b892384b97
+    6fb7c09b3c85fd74e
+  * fix(cve): CVE-2026-135713 (medium) - avformat/mmst: Fail when the
+    ASF header has no packet size or no streams   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/94c3187ef7384735b2902abb34a9
+    5cbe2400a159
+  * fix(cve): CVE-2026-135705 (unknown) - avformat/rtpdec_h264: Ignore
+    framesize attributes without a height   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/e5fe2cbebcb666bb132ab26d8dac
+    bace383936c7
+  * fix(cve): CVE-2026-135721 (unknown) - avformat/rtpenc_vc2hq: Stop on
+    data units shorter than their header   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/7a4da23a852b88f2b29187a0c908
+    dc0b911612f9
+  * fix(cve): CVE-2026-135715 (unknown) - avformat/movenc: Check the
+    pixel format for AVIF output   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/6fdfafa31a535c5a6b50712ee85f
+    59c0a7a02bd4
+  * fix(cve): CVE-2026-135712 (unknown) - avformat/img2enc: Compute the
+    split plane sizes in 64 bit   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/ff53919a2d8442058d58ba0e83d1
+    6cc9e29d73fb
+  * fix(cve): CVE-2026-135714 (unknown) - avformat/rtmppkt: Terminate
+    truncated AMF strings at the bytes read   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/09282853e82a1a881e7e5b061030
+    063f48df2b95
+  * fix(cve): CVE-2026-135709 (unknown) - avformat/oggenc: Reset the
+    current page when it cannot be buffered   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/6d40aa17395aaba80922441bcfb5
+    8399a88475e3
+  * fix(cve): CVE-2026-135723 (unknown) - avformat/imf_cpl: Do not free
+    the marker label on scope allocation failure   Upstream:
+    https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/301a611370a0ba81f4a71d3
+    b7ccd064623606c1b
+  * fix(cve): CVE-2026-135716 (unknown) - avformat/nut: Fix files with
+    many streams   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/52b653190c001e132ef35ee6f113
+    b0f413d16e79
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 09:47:11 +0800
 
