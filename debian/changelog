@@ -74,6 +74,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     envelope writing without channels   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/0b1c279b62af82e422e3fc21ba6c
     c2fc3154dc76
+
+  * fix(cve): CVE-2026-120243 (medium) - avcodec/g2meet: check the
+    palette index of Kempf tile pixels   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/edad2d0dafcf44fa315eab716fd0
+    183ce808053b
 ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135736 (high) - avfilter/vf_deband: reject the
