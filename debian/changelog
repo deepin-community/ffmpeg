@@ -89,6 +89,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     of the raster the input ends in   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/356a391bf57df2fb80fd61f2821c
     8c83d15ce180
+
+  * fix(cve): CVE-2026-135704 (medium) - avformat/mxg: Fail on truncated
+    marker segments   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/e0941f6abba868eff5cdad37eef4
+    22342c520e63
 ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135736 (high) - avfilter/vf_deband: reject the
