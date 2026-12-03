@@ -34,6 +34,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     palette read   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/489c5905e93f6e58091521180a00
     d0e4348a3ee9
+
+  * fix(cve): CVE-2026-137907 (high) - avfilter/boxblur: reject pixel
+    formats deeper than 16 bits   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/4fd35f8cd2ee197f12c01ace4649
+    b2210556eec1
 ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135736 (high) - avfilter/vf_deband: reject the
