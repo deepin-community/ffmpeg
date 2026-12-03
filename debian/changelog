@@ -104,6 +104,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     rest of a row the input ends in   Upstream:
     https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/7c73707355708c846f718cc
     a90096bc1a33c8989
+
+  * fix(cve): CVE-2026-120246 (medium) - avcodec/cdxl: check the palette
+    index of HAM pixels   Upstream:
+    https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/47313ad3f9f33b892384b97
+    6fb7c09b3c85fd74e
 ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135736 (high) - avfilter/vf_deband: reject the
