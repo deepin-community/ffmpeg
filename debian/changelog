@@ -144,6 +144,14 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     the marker label on scope allocation failure   Upstream:
     https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/301a611370a0ba81f4a71d3
     b7ccd064623606c1b
+
+  * fix(cve): CVE-2026-135716 (unknown) - avformat/nut: Fix files with
+    many streams   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/52b653190c001e132ef35ee6f113
+    b0f413d16e79
+
+ -- zhanghongyuan <zhanghongyuan@uniontech.com>  Thu, 03 Dec 2026 14:54:11 +0800
+
 ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135736 (high) - avfilter/vf_deband: reject the
