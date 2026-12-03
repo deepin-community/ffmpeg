@@ -29,6 +29,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     the buffer for the bytes that are read   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/edc96a209b25b78d3e4b96e95177
     4eb13c8da0b0
+
+  * fix(cve): CVE-2026-135719 (unknown) - avformat/dxa: Check the CMAP
+    palette read   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/489c5905e93f6e58091521180a00
+    d0e4348a3ee9
 ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135736 (high) - avfilter/vf_deband: reject the
