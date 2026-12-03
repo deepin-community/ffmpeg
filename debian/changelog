@@ -114,6 +114,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     ASF header has no packet size or no streams   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/94c3187ef7384735b2902abb34a9
     5cbe2400a159
+
+  * fix(cve): CVE-2026-135705 (unknown) - avformat/rtpdec_h264: Ignore
+    framesize attributes without a height   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/e5fe2cbebcb666bb132ab26d8dac
+    bace383936c7
 ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135736 (high) - avfilter/vf_deband: reject the
