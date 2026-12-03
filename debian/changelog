@@ -24,6 +24,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     ASF packet lengths beyond the RTP payload   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/b65f572aebeac1e722590ab54512
     85403c297839
+
+  * fix(cve): CVE-2026-135706 (unknown) - avformat/libmodplug: Allocate
+    the buffer for the bytes that are read   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/edc96a209b25b78d3e4b96e95177
+    4eb13c8da0b0
 ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135736 (high) - avfilter/vf_deband: reject the
