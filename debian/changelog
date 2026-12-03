@@ -99,6 +99,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     scanline the input ends in   Upstream:
     https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/ecd5dfc308a164757e7f25b
     1afefd8db21b43cf9
+
+  * fix(cve): CVE-2026-120247 (medium) - avcodec/huffyuvdec: zero the
+    rest of a row the input ends in   Upstream:
+    https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/7c73707355708c846f718cc
+    a90096bc1a33c8989
 ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135736 (high) - avfilter/vf_deband: reject the
