@@ -134,6 +134,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     split plane sizes in 64 bit   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/ff53919a2d8442058d58ba0e83d1
     6cc9e29d73fb
+
+  * fix(cve): CVE-2026-135714 (unknown) - avformat/rtmppkt: Terminate
+    truncated AMF strings at the bytes read   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/09282853e82a1a881e7e5b061030
+    063f48df2b95
 ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135736 (high) - avfilter/vf_deband: reject the
