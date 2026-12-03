@@ -84,6 +84,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     stream has an RMStream   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/bc6140f3972b740c6304addaefe5
     bbbb6046b856
+
+  * fix(cve): CVE-2026-120245 (medium) - avcodec/sunrast: zero the rest
+    of the raster the input ends in   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/356a391bf57df2fb80fd61f2821c
+    8c83d15ce180
 ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135736 (high) - avfilter/vf_deband: reject the
