@@ -14,6 +14,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     packet header buffer large enough   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/041098a1a3bee481a1c8e905257b
     a04dad0c60a1
+
+  * fix(cve): CVE-2026-135707 (unknown) - avformat/nistspheredec: Fix
+    the check of ff_alloc_extradata()   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/8e5dd5c728e4f49aad2dfb3852e0
+    5375d4a0fa12
 ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135736 (high) - avfilter/vf_deband: reject the
