@@ -139,6 +139,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     truncated AMF strings at the bytes read   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/09282853e82a1a881e7e5b061030
     063f48df2b95
+
+  * fix(cve): CVE-2026-135723 (unknown) - avformat/imf_cpl: Do not free
+    the marker label on scope allocation failure   Upstream:
+    https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/301a611370a0ba81f4a71d3
+    b7ccd064623606c1b
 ffmpeg (7:6.1.5-0deepin17) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135736 (high) - avfilter/vf_deband: reject the
