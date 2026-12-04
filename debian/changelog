@@ -155,6 +155,10 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     the lookup tables for all 16 bit sample values   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/7c41b26f114742c1c3c0f7287b02
     f00740f8e47b
+  * fix(cve): CVE-2026-135744 (medium) - avfilter/vf_lut3d: clip planar
+    high bit depth samples in lut1d   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/01380721ab8c23c6d378b5b83515
+    c212f682ee70
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 09:47:11 +0800
 
