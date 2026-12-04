@@ -138,6 +138,10 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     message size in an int   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/78afb1d6e99ba2d3264f053ae4c0
     e4487a9c824c
+  * fix(cve): CVE-2026-135740 (high) - avfilter/vf_readeia608: clip high
+    bit depth samples to the histogram   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/df1ddf75db9a1ff36a35019511e1
+    7f795cf20c55.patch
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 09:47:11 +0800
 
