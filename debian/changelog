@@ -163,6 +163,10 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     the histogram for all 16 bit sample values   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/fa10042f748f20fad0cc0ee8fdce
     be96b76603af
+  * fix(cve): CVE-2026-135735 (medium) - avfilter/vf_colorchannelmixer:
+    mask planar high bit depth samples to their depth   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/0c26170b1c8b4f14a3386f9a0da2
+    9c637816f053
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 09:47:11 +0800
 
