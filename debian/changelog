@@ -146,6 +146,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     the histograms for all 16 bit sample values   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/04955e8b148fa3e7ab022cbb9f5e
     35c49165ae21
+  * fix(cve): CVE-2026-135741 (medium) - avfilter/vf_lut2: restrict the
+    pixel formats of the second input when an output depth is set
+    Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/7b8c4c526990910dd8ed47ead8dd
+    523a716a67b0
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 09:47:11 +0800
 
