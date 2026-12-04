@@ -142,6 +142,10 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     bit depth samples to the histogram   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/df1ddf75db9a1ff36a35019511e1
     7f795cf20c55.patch
+  * fix(cve): CVE-2026-135738 (high) - avfilter/vf_signalstats: allocate
+    the histograms for all 16 bit sample values   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/04955e8b148fa3e7ab022cbb9f5e
+    35c49165ae21
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 09:47:11 +0800
 
