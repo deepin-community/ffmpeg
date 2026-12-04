@@ -130,6 +130,10 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/3dd257f99b5cdc1bf38e1cadff1e
     34ec559c7b7c
+  * fix(cve): CVE-2026-135737 (high) - avfilter/vf_tmidequalizer: clip
+    high bit depth samples to the histogram   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/436a434a3efe4338054824c1b482
+    760ba5362997.patch
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 09:47:11 +0800
 
