@@ -176,6 +176,10 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     https://github.com/FFmpeg/FFmpeg/commit/813c28d1ce216502ee21d4912980
     689ad60333d3,https://github.com/FFmpeg/FFmpeg/commit/5e0ca682a43f3c3
     d2b443c0d86d6a3d4d6ad4dd7
+  * fix(cve): CVE-2026-144455 (medium) - swscale: Fix out-of-bounds
+    write errors in yuv2rgb_lasx.c file.   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/de2e82037c9a6cbaaf227a512178
+    695e163336af
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 09:47:11 +0800
 
