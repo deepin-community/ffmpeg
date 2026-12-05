@@ -171,6 +171,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     picture in the extradata   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/f1a000d41f3b5de2c305b5abb6e2
     718d070fedcc
+  * fix(cve): CVE-2026-144456 (medium) - avformat/dashdec: check NULL
+    pointer of av_strtok value before use it   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/813c28d1ce216502ee21d4912980
+    689ad60333d3,https://github.com/FFmpeg/FFmpeg/commit/5e0ca682a43f3c3
+    d2b443c0d86d6a3d4d6ad4dd7
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 09:47:11 +0800
 
