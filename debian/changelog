@@ -185,6 +185,10 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     https://github.com/FFmpeg/FFmpeg/commit/8702f12c9daa199cc4d7c17164b1
     3c3cdcdc2436,https://github.com/FFmpeg/FFmpeg/commit/975efaef5904077
     4ba46c4e8cbf7d3ad0f0c1872
+  * fix(cve): CVE-2026-135731 (medium) - avformat/rtpenc_vc2hq: Limit
+    the bit reader to the transform parameters   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/d0d095dfe8d5aeee4a08034ac4a5
+    eaac08b691e8
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 09:47:11 +0800
 
