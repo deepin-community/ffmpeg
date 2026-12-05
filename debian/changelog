@@ -149,6 +149,10 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     many streams   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/52b653190c001e132ef35ee6f113
     b0f413d16e79
+  * fix(cve): CVE-2026-125184 (medium) - avcodec/cscd: allocate the
+    decompression buffer zeroed   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/e58c4eb98f0f3c0523089fb9d037
+    eedfcbd204d9
 
  -- zhanghongyuan <zhanghongyuan@uniontech.com>  Thu, 03 Dec 2026 14:54:11 +0800
 
