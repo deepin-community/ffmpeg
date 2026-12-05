@@ -189,6 +189,10 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     the bit reader to the transform parameters   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/d0d095dfe8d5aeee4a08034ac4a5
     eaac08b691e8
+  * fix(cve): CVE-2026-135730 (medium) - avformat/vpk: Compute the last
+    block size per channel   Upstream:
+    https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/b6d9d20053cf308beac3e1c
+    3b50c229d9539c787
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 02 Dec 2026 09:47:11 +0800
 
