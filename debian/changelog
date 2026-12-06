@@ -162,6 +162,10 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     unsupported D-10 audio codecs   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/a0be2cc8963c2829f39393927216
     41884ec1ae6e
+  * fix(cve): CVE-2026-125231 (medium) - avcodec/adxdec: validate the
+    sample rate before changing the channel layout   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/515dcad73d77711507083cae3913
+    c9327c0977c6
 
  -- zhanghongyuan <zhanghongyuan@uniontech.com>  Thu, 03 Dec 2026 14:54:11 +0800
 
