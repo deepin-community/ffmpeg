@@ -153,6 +153,11 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     the language in the lang attribute   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/bc2316e2d1dcc3a6687b7d46a3ed
     6bae42b8a9ba
+  * fix(cve): CVE-2026-135728 (medium) - avformat/dashdec: Check the URL
+    size accumulation for overflow   Upstream:
+    https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/d63ae502bb5e95ed7d4156b
+    3fcb1a3d2b3b979c0,https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/6fd69
+    1349b5ba2c4e2f8585d3e37a80e27996f71
 
  -- zhanghongyuan <zhanghongyuan@uniontech.com>  Thu, 03 Dec 2026 14:54:11 +0800
 
