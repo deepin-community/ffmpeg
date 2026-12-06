@@ -158,6 +158,10 @@ ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
     https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/d63ae502bb5e95ed7d4156b
     3fcb1a3d2b3b979c0,https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/6fd69
     1349b5ba2c4e2f8585d3e37a80e27996f71
+  * fix(cve): CVE-2026-135732 (medium) - avformat/mxfenc: Fail on
+    unsupported D-10 audio codecs   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/a0be2cc8963c2829f39393927216
+    41884ec1ae6e
 
  -- zhanghongyuan <zhanghongyuan@uniontech.com>  Thu, 03 Dec 2026 14:54:11 +0800
 
