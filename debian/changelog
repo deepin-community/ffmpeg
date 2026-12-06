@@ -1,3 +1,12 @@
+ffmpeg (7:6.1.5-0deepin19) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-125174 (medium) - avcodec/hap: do not hide the
+    failure of the chunk table allocation   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/f8c4c6400e835bf65e8b9cc12aba
+    9e5c4d1c818c
+
+ -- deepin-ci-robot <packages@deepin.org>  Sun, 06 Dec 2026 09:35:30 +0800
+
 ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135710 (unknown) - avformat/sierravmd: Do not
