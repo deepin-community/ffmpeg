@@ -1,3 +1,110 @@
+ffmpeg (7:6.1.5-0deepin20) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-125184 (medium) - avcodec/cscd: allocate the
+    decompression buffer zeroed   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/e58c4eb98f0f3c0523089fb9d037
+    eedfcbd204d9
+  * fix(cve): CVE-2026-125209 (high) - avcodec/dvdsubenc: account for
+    the byte alignment of each RLE line   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/8702f12c9daa199cc4d7c17164b1
+    3c3cdcdc2436,https://github.com/FFmpeg/FFmpeg/commit/975efaef5904077
+    4ba46c4e8cbf7d3ad0f0c1872
+  * fix(cve): CVE-2026-125231 (medium) - avcodec/adxdec: validate the
+    sample rate before changing the channel layout   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/515dcad73d77711507083cae3913
+    c9327c0977c6
+  * fix(cve): CVE-2026-135709 (unknown) - avformat/oggenc: Reset the
+    current page when it cannot be buffered   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/6d40aa17395aaba80922441bcfb5
+    8399a88475e3
+  * fix(cve): CVE-2026-135728 (medium) - avformat/dashdec: Check the URL
+    size accumulation for overflow   Upstream:
+    https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/d63ae502bb5e95ed7d4156b
+    3fcb1a3d2b3b979c0,https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/6fd69
+    1349b5ba2c4e2f8585d3e37a80e27996f71
+  * fix(cve): CVE-2026-135729 (medium) - avformat/webmdashenc: Escape
+    the language in the lang attribute   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/bc2316e2d1dcc3a6687b7d46a3ed
+    6bae42b8a9ba
+  * fix(cve): CVE-2026-135730 (medium) - avformat/vpk: Compute the last
+    block size per channel   Upstream:
+    https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/b6d9d20053cf308beac3e1c
+    3b50c229d9539c787
+  * fix(cve): CVE-2026-135731 (medium) - avformat/rtpenc_vc2hq: Limit
+    the bit reader to the transform parameters   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/d0d095dfe8d5aeee4a08034ac4a5
+    eaac08b691e8
+  * fix(cve): CVE-2026-135732 (medium) - avformat/mxfenc: Fail on
+    unsupported D-10 audio codecs   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/a0be2cc8963c2829f39393927216
+    41884ec1ae6e
+  * fix(cve): CVE-2026-135734 (high) - avfilter/vf_deflicker: allocate
+    the histogram for all 16 bit sample values   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/fa10042f748f20fad0cc0ee8fdce
+    be96b76603af
+  * fix(cve): CVE-2026-135735 (medium) - avfilter/vf_colorchannelmixer:
+    mask planar high bit depth samples to their depth   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/0c26170b1c8b4f14a3386f9a0da2
+    9c637816f053
+  * fix(cve): CVE-2026-135737 (high) - avfilter/vf_tmidequalizer: clip
+    high bit depth samples to the histogram   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/436a434a3efe4338054824c1b482
+    760ba5362997.patch
+  * fix(cve): CVE-2026-135738 (high) - avfilter/vf_signalstats: allocate
+    the histograms for all 16 bit sample values   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/04955e8b148fa3e7ab022cbb9f5e
+    35c49165ae21
+  * fix(cve): CVE-2026-135740 (high) - avfilter/vf_readeia608: clip high
+    bit depth samples to the histogram   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/df1ddf75db9a1ff36a35019511e1
+    7f795cf20c55.patch
+  * fix(cve): CVE-2026-135741 (medium) - avfilter/vf_lut2: restrict the
+    pixel formats of the second input when an output depth is set
+    Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/7b8c4c526990910dd8ed47ead8dd
+    523a716a67b0
+  * fix(cve): CVE-2026-135742 (high) - avfilter/f_zmq: do not store the
+    message size in an int   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/78afb1d6e99ba2d3264f053ae4c0
+    e4487a9c824c
+  * fix(cve): CVE-2026-135743 (critical) - avfilter/af_dynaudnorm:
+    resize the gain histories by the change of the filter size
+    Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/3dd257f99b5cdc1bf38e1cadff1e
+    34ec559c7b7c
+  * fix(cve): CVE-2026-135744 (medium) - avfilter/vf_lut3d: clip planar
+    high bit depth samples in lut1d   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/01380721ab8c23c6d378b5b83515
+    c212f682ee70
+  * fix(cve): CVE-2026-135745 (medium) - avfilter/vf_curves: allocate
+    the lookup tables for all 16 bit sample values   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/7c41b26f114742c1c3c0f7287b02
+    f00740f8e47b
+  * fix(cve): CVE-2026-144455 (medium) - swscale: Fix out-of-bounds
+    write errors in yuv2rgb_lasx.c file.   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/de2e82037c9a6cbaaf227a512178
+    695e163336af
+  * fix(cve): CVE-2026-144456 (medium) - avformat/dashdec: check NULL
+    pointer of av_strtok value before use it   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/813c28d1ce216502ee21d4912980
+    689ad60333d3,https://github.com/FFmpeg/FFmpeg/commit/5e0ca682a43f3c3
+    d2b443c0d86d6a3d4d6ad4dd7
+  * fix(cve): CVE-2026-145314 (high) - avcodec/mpeg12dec: reject a
+    picture in the extradata   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/f1a000d41f3b5de2c305b5abb6e2
+    718d070fedcc
+
+ -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 00:00:00 +0800
+
+ffmpeg (7:6.1.5-0deepin19) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-125174 (medium) - avcodec/hap: do not hide the
+    failure of the chunk table allocation   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/f8c4c6400e835bf65e8b9cc12aba
+    9e5c4d1c818c
+
+ -- deepin-ci-robot <packages@deepin.org>  Sun, 06 Dec 2026 09:44:00 +0800
+
 ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135710 (unknown) - avformat/sierravmd: Do not
