@@ -4,6 +4,10 @@ ffmpeg (7:6.1.5-0deepin19) unstable; urgency=medium
     failure of the chunk table allocation   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/f8c4c6400e835bf65e8b9cc12aba
     9e5c4d1c818c
+  * fix(cve): CVE-2026-125231 (medium) - avcodec/adxdec: validate the
+    sample rate before changing the channel layout   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/515dcad73d77711507083cae3913
+    c9327c0977c6
 
  -- deepin-ci-robot <packages@deepin.org>  Sun, 06 Dec 2026 09:44:00 +0800
 
