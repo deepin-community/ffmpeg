@@ -1,3 +1,12 @@
+ffmpeg (7:6.1.5-0deepin19) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-135709 (unknown) - avformat/oggenc: Reset the
+    current page when it cannot be buffered   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/6d40aa17395aaba80922441bcfb5
+    8399a88475e3
+
+ -- zhanghongyuan <zhanghongyuan@uniontech.com>  Wed, 16 Dec 2026 16:18:57 +0800
+
 ffmpeg (7:6.1.5-0deepin18) unstable; urgency=medium
 
   * fix(cve): CVE-2026-135710 (unknown) - avformat/sierravmd: Do not
