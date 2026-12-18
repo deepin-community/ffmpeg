@@ -122,6 +122,10 @@ ffmpeg (7:6.1.5-0deepin20) unstable; urgency=medium
     pictures starting from the last row of each plane   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/ed27b2c498e343cd68f2871da535
     c2a37525087b
+  * fix(cve): CVE-2026-154764 (medium) - avformat/rtpenc_latm: check
+    that the PayloadLengthInfo fits the RTP payload   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/6cf8bfb57dece3f932d5275be8e8
+    10de6042838b
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 18 Dec 2026 10:35:00 +0800
 
