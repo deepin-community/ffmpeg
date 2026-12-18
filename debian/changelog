@@ -106,6 +106,10 @@ ffmpeg (7:6.1.5-0deepin20) unstable; urgency=medium
     custom_stride smaller than one row   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/8e55f4f3e9eb05073b2738e7a3d9
     9670777e5e04
+  * fix(cve): CVE-2026-154766 (low) - avcodec/dcaenc: fill the LFE
+    history from the LFE channel   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/f391d256fdeb64245f2693e85ebd
+    662e09262124
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 18 Dec 2026 10:35:00 +0800
 
