@@ -114,6 +114,10 @@ ffmpeg (7:6.1.5-0deepin20) unstable; urgency=medium
     overflow in parse_playlist()   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/2b852753974b5aa7088f7c8f657e
     20c451e10955
+  * fix(cve): CVE-2026-154762 (medium) - avfilter/vf_ssim360: use the
+    sample stride for the tape maps   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/9e1918b513fef04cd656f68fa0f6
+    11561456badc
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 18 Dec 2026 10:35:00 +0800
 
