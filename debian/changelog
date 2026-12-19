@@ -12,6 +12,10 @@ ffmpeg (7:6.1.5-0deepin19) unstable; urgency=medium
     number after every tag   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/4800bf20d82243fb8e3131061d3a
     3e70536c42fa
+  * fix(cve): CVE-2026-154752 (high) - avformat/asfdec_f: index the seek
+    position table by ASF stream number   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/1088e8b43e7f367a7311b7a51410
+    fcf149d6cda8
 
  -- zhanghongyuan <zhanghongyuan@uniontech.com>  Wed, 16 Dec 2026 16:18:57 +0800
 
