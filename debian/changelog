@@ -8,6 +8,10 @@ ffmpeg (7:6.1.5-0deepin19) unstable; urgency=medium
     data unit whose size does not fit the bit reader   Upstream:
     https://github.com/FFmpeg/FFmpeg/commit/da555d4caaa2b9a71eef85a46b1e
     c727286a8be8
+  * fix(cve): CVE-2026-154745 (medium) - avcodec/cfhd: check the channel
+    number after every tag   Upstream:
+    https://github.com/FFmpeg/FFmpeg/commit/4800bf20d82243fb8e3131061d3a
+    3e70536c42fa
 
  -- zhanghongyuan <zhanghongyuan@uniontech.com>  Wed, 16 Dec 2026 16:18:57 +0800
 
