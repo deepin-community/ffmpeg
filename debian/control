@@ -51,8 +51,6 @@ Build-Depends:
  libcdio-paranoia-dev,
 # --enable-libchromaprint
  libchromaprint-dev <!pkg.ffmpeg.stage1>,
-# --enable-libcodec2
- libcodec2-dev,
 # --enable-libdav1d
  libdav1d-dev,
 # --enable-libdc1394
@@ -109,8 +107,6 @@ Build-Depends:
  libopus-dev,
 # --enable-libplacebo
  libplacebo-dev (>= 4.192) [linux-any] <!pkg.ffmpeg.stage1>,
-# --enable-pocketsphinx
- libpocketsphinx-dev (>= 0.8+5prealpha+1-7~) [!alpha !hppa !ia64 !m68k !mips64el !powerpc !ppc64 !s390x !sparc64],
 # --enable-libpulse
  libpulse-dev,
 # --enable-librabbitmq

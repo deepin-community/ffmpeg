@@ -28,6 +28,8 @@ CONFIG := --prefix=/usr \
 	--arch=$(DEB_HOST_ARCH_CPU) \
 	--enable-gpl \
 	--disable-stripping \
+	--disable-libcodec2 \
+	--disable-pocketsphinx \
 	--enable-gnutls \
 	--enable-ladspa \
 	--enable-libaom \
@@ -36,7 +38,6 @@ CONFIG := --prefix=/usr \
 	--enable-libbs2b \
 	--enable-libcaca \
 	--enable-libcdio \
-	--enable-libcodec2 \
 	--enable-libdav1d \
 	--enable-libflite \
 	--enable-libfontconfig \
@@ -89,11 +90,6 @@ CONFIG += --disable-sndio
 # avoid libjxl on alpha for now
 ifneq (alpha,$(DEB_HOST_ARCH))
 	CONFIG += --enable-libjxl
-endif
-
-# avoid pocketsphinx on mips (bug#812335), alpha, ia64 and big-endian (bug#968456)
-ifeq (,$(filter mips% alpha ia64,$(DEB_HOST_ARCH))$(filter big,$(DEB_HOST_ARCH_ENDIAN)))
-	CONFIG += --enable-pocketsphinx
 endif
 
 # avoid librsvg on almost all ports (bug#983344, bug#991556)

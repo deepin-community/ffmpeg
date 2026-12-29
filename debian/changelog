@@ -1,3 +1,10 @@
+ffmpeg (7:6.1.5-0deepin21) stable; urgency=medium
+
+  * Disable libcodec2 and pocketsphinx support.
+  * Drop the corresponding build dependencies.
+
+ -- xinpeng.wang <wangxinpeng@uniontech.com>  Tue, 29 Dec 2026 16:37:14 +0800
+
 ffmpeg (7:6.1.5-0deepin20) unstable; urgency=medium
 
   * fix(cve): CVE-2026-125174 (medium) - avcodec/hap: do not hide the
